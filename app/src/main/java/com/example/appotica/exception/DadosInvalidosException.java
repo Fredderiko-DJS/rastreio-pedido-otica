@@ -1,5 +1,9 @@
 package com.example.appotica.exception;
 
+/**
+ * Exceção lançada quando os dados de uma ordem de serviço não atendem
+ * às regras de validação do aplicativo.
+ */
 public class DadosInvalidosException extends Exception {
 
     /**
