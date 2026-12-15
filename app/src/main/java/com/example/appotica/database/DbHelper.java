@@ -4,6 +4,10 @@ import android.content.Context;
 import android.database.sqlite.SQLiteDatabase;
 import android.database.sqlite.SQLiteOpenHelper;
 
+/**
+ * Gerecia a criação e a versao do banco de dados SQLite do app
+ */
+
 public class DbHelper extends SQLiteOpenHelper {
     public static final String NOME_BANCO = "otica.db";
     public static final int VERSAO_BANCO=  1;
