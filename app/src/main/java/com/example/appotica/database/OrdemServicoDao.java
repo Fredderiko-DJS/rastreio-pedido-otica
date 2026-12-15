@@ -93,7 +93,7 @@ public class OrdemServicoDao {
      * @param id identificador da ordem de serviço
      * @return a {@link OrdemServico} encontrada, ou {@code null} se não existir
      */
-    public OrdemServico buscarpoId(int id){
+    public OrdemServico buscarPorId(int id){
         OrdemServico achada = null;
         try {
             SQLiteDatabase db = helper.getReadableDatabase();
@@ -124,7 +124,7 @@ public class OrdemServicoDao {
      * @param os objeto com o id e os novos dados
      * @return quantidade de linhas alteradas
      */
-    public int atulizar(OrdemServico os){
+    public int atualizar(OrdemServico os){
         try {
 
 
@@ -132,7 +132,7 @@ public class OrdemServicoDao {
         ContentValues valores = new ContentValues();
         valores.put(DbHelper.CLIENTE, os.getCliente());
         valores.put(DbHelper.TELEFONE, os.getTelefone());
-        valores.put(DbHelper.TIPO_SERVICO, os.getTipoServiço());
+        valores.put(DbHelper.TIPO_SERVICO, os.getTipoServico());
         valores.put(DbHelper.DESCRICAO, os.getDescricao());
         valores.put(DbHelper.VALOR, os.getValor());
 

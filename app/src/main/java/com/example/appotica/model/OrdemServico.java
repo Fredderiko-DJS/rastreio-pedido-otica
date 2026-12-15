@@ -4,7 +4,7 @@ public class OrdemServico {
     private final int id;
     private final String cliente;
     private final String telefone;
-    private final String tipoServiço;
+    private final String tipoServico;
     private final String descricao;
     private final double valor;
 
@@ -22,7 +22,7 @@ public class OrdemServico {
         this.id = id;
         this.cliente = cliente;
         this.telefone = telefone;
-        this.tipoServiço = tipoServiço;
+        this.tipoServico = tipoServiço;
         this.descricao = descricao;
         this.valor = valor;
     }
@@ -39,8 +39,8 @@ public class OrdemServico {
         return telefone;
     }
 
-    public String getTipoServiço() {
-        return tipoServiço;
+    public String getTipoServico() {
+        return tipoServico;
     }
 
     public String getDescricao() {
