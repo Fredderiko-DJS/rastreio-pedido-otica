@@ -47,3 +47,14 @@
 - **Sintoma:** quando eu estava fazendo o adapter nao me liguei que sem querer tinha botado a variavel tipoServico com ç e não estava reconhecendo a variavel no adapter
 - **Onde estava o problema:** na  calsse OrdemServico onde a variavel tipoServico estava escrito com ç.
 - **Como foi corrigido:**  utilizei o console e fui rastreando o erro ate a classe OrdemServico onde fiz a alteração e refatorei o restante das classe que estavam com o mesmo erro.
+
+## Capturas de Tela
+
+- **Tela Principal (Cadastro e Lista):**
+  ![Tela Principal](prints/tela_cadastro_os.jpg)
+
+- **Tela de Edição:**
+  ![Tela de Edição](prints/tela_editar.jpg)
+
+- **Confirmação de Exclusão:**
+  ![Confirmação de Exclusão](prints/confirmar_exclusao.jpg)

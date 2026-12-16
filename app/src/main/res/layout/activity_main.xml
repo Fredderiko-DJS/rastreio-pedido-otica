@@ -1,63 +1,87 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/main"
     android:layout_width="match_parent"
-    android:background="@drawable/bg_marca_dagua"
     android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:padding="16dp">
+    android:background="#FFFFFF">
 
-    <EditText
-        android:id="@+id/etCliente"
-        android:layout_width="match_parent"
+    <ImageView
+        android:layout_width="260dp"
         android:layout_height="wrap_content"
-        android:hint="Nome do cliente"
-        android:inputType="textPersonName" />
+        android:layout_gravity="center"
+        android:adjustViewBounds="true"
+        android:alpha="0.10"
+        android:contentDescription="@null"
+        android:src="@drawable/fundo_otica_vertical" />
 
-    <EditText
-        android:id="@+id/etTelefone"
+    <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="8dp"
-        android:hint="Telefone (10 ou 11 dígitos)"
-        android:inputType="phone" />
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp">
 
-    <EditText
-        android:id="@+id/etTipoServico"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="8dp"
-        android:hint="Tipo (Conserto ou Conjunto Armação e Lente)"
-        android:inputType="textCapSentences" />
+        <EditText
+            android:id="@+id/etCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nome do cliente"
+            android:inputType="textPersonName"
+            android:textColor="#212121"
+            android:textColorHint="#616161" />
 
-    <EditText
-        android:id="@+id/etDescricao"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="8dp"
-        android:hint="Descrição do serviço / armação e lente"
-        android:inputType="textCapSentences" />
+        <EditText
+            android:id="@+id/etTelefone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Telefone (10 ou 11 dígitos)"
+            android:inputType="phone"
+            android:textColor="#212121"
+            android:textColorHint="#616161" />
 
-    <EditText
-        android:id="@+id/etValor"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="8dp"
-        android:hint="Valor (ex.: 250.00)"
-        android:inputType="numberDecimal" />
+        <EditText
+            android:id="@+id/etTipoServico"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Tipo (Conserto ou Conjunto Armação e Lente)"
+            android:inputType="textCapSentences"
+            android:textColor="#212121"
+            android:textColorHint="#616161" />
 
-    <Button
-        android:id="@+id/btnSalvar"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="12dp"
-        android:text="Salvar OS" />
+        <EditText
+            android:id="@+id/etDescricao"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Descrição do serviço / armação e lente"
+            android:inputType="textCapSentences"
+            android:textColor="#212121"
+            android:textColorHint="#616161" />
 
-    <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/rvOrdensServico"
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_marginTop="12dp"
-        android:layout_weight="1" />
+        <EditText
+            android:id="@+id/etValor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Valor (ex.: 250.00)"
+            android:inputType="numberDecimal"
+            android:textColor="#212121"
+            android:textColorHint="#616161" />
 
-</LinearLayout>
+        <Button
+            android:id="@+id/btnSalvar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Salvar OS" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvOrdensServico"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="12dp"
+            android:layout_weight="1" />
+
+    </LinearLayout>
+</FrameLayout>

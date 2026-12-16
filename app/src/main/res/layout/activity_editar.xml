@@ -1,63 +1,88 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/bg_marca_dagua"
-    android:orientation="vertical"
-    android:padding="16dp">
+    android:background="#FFFFFF">
 
-    <TextView
-        android:layout_width="match_parent"
+    <ImageView
+        android:layout_width="260dp"
         android:layout_height="wrap_content"
-        android:text="Editar Ordem de Serviço"
-        android:textSize="18sp"
-        android:textStyle="bold" />
+        android:layout_gravity="center"
+        android:adjustViewBounds="true"
+        android:alpha="0.10"
+        android:contentDescription="@null"
+        android:src="@drawable/fundo_otica_vertical" />
 
-    <EditText
-        android:id="@+id/etEditarCliente"
+    <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="12dp"
-        android:hint="Nome do cliente"
-        android:inputType="textPersonName" />
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp">
 
-    <EditText
-        android:id="@+id/etEditarTelefone"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="8dp"
-        android:hint="Telefone (10 ou 11 dígitos)"
-        android:inputType="phone" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Editar Ordem de Serviço"
+            android:textColor="#212121"
+            android:textSize="18sp"
+            android:textStyle="bold" />
 
-    <EditText
-        android:id="@+id/etEditarTipoServico"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="8dp"
-        android:hint="Tipo (Conserto ou Conjunto Armação e Lente)"
-        android:inputType="textCapSentences" />
+        <EditText
+            android:id="@+id/etEditarCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="Nome do cliente"
+            android:inputType="textPersonName"
+            android:textColor="#212121"
+            android:textColorHint="#616161" />
 
-    <EditText
-        android:id="@+id/etEditarDescricao"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="8dp"
-        android:hint="Descrição do serviço / armação e lente"
-        android:inputType="textCapSentences" />
+        <EditText
+            android:id="@+id/etEditarTelefone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Telefone (10 ou 11 dígitos)"
+            android:inputType="phone"
+            android:textColor="#212121"
+            android:textColorHint="#616161" />
 
-    <EditText
-        android:id="@+id/etEditarValor"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="8dp"
-        android:hint="Valor (ex.: 250.00)"
-        android:inputType="numberDecimal" />
+        <EditText
+            android:id="@+id/etEditarTipoServico"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Tipo (Conserto ou Conjunto Armação e Lente)"
+            android:inputType="textCapSentences"
+            android:textColor="#212121"
+            android:textColorHint="#616161" />
 
-    <Button
-        android:id="@+id/btnAtualizar"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:text="Salvar Alterações" />
+        <EditText
+            android:id="@+id/etEditarDescricao"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Descrição do serviço / armação e lente"
+            android:inputType="textCapSentences"
+            android:textColor="#212121"
+            android:textColorHint="#616161" />
 
-</LinearLayout>
+        <EditText
+            android:id="@+id/etEditarValor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Valor (ex.: 250.00)"
+            android:inputType="numberDecimal"
+            android:textColor="#212121"
+            android:textColorHint="#616161" />
+
+        <Button
+            android:id="@+id/btnAtualizar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Salvar Alterações" />
+
+    </LinearLayout>
+</FrameLayout>
