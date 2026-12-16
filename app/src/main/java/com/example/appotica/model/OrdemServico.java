@@ -1,5 +1,9 @@
 package com.example.appotica.model;
 
+/**
+ * Representa uma ordem de serviço (OS) de uma ótica, como conserto
+ * ou venda de conjunto de armação e lente.
+ */
 public class OrdemServico {
     private final int id;
     private final String cliente;

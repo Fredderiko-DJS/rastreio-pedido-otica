@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"com.example.appotica.exception"},{"l":"com.example.appotica.model"},{"l":"com.example.appotica.validation"}];updateSearchResults();
